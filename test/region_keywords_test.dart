@@ -38,7 +38,7 @@ SmsPack rwPack({Object? keywords = const [
     'id': 'rw_keywords_test',
     'country': 'RW',
     'senders': ['M-Money'],
-    if (keywords != null) 'keywords': keywords,
+    'keywords': ?keywords,
     'templates': [
       {
         'id': 't',
